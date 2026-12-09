@@ -1,0 +1,39 @@
+# Muster security.txt nach RFC 9116 – CRA-Akte (cra-akte.de), CC BY 4.0, Stand 09.12.2026
+#
+# Zweck: Sicherheitsforschende und Nutzer finden maschinenlesbar, wohin sie Schwachstellen melden.
+# Bezug CRA: Der Hersteller gibt eine Kontaktadresse für Schwachstellenmeldungen an (Anhang I Teil II Nr. 6)
+# und benennt eine leicht auffindbare zentrale Anlaufstelle (Art. 13 Abs. 17). Eine security.txt ist dafür ein
+# gängiger Weg, aber nicht vorgeschrieben – nennen Sie die Anlaufstelle zusätzlich in den Nutzerinformationen
+# nach Anhang II.
+#
+# So verwenden:
+# 1. Alle Zeilen mit <...> ersetzen, Kommentare (#) nach Bedarf löschen.
+# 2. Datei unter https://ihre-domain.example/.well-known/security.txt veröffentlichen (Pflichtort nach RFC 9116).
+# 3. Expires spätestens nach einem Jahr erneuern (RFC 9116 empfiehlt weniger als ein Jahr) – Termin eintragen.
+# 4. Empfohlen: Datei mit OpenPGP signieren (Klartextsignatur).
+#
+# Pflichtfelder nach RFC 9116: Contact (mindestens eines) und Expires (genau eines).
+
+Contact: mailto:<security@ihre-domain.example>
+# Weitere Wege sind erlaubt, z. B. ein Webformular oder eine Telefonnummer:
+# Contact: https://<ihre-domain.example>/sicherheit/melden
+# Contact: tel:<+49-...>
+
+Expires: <2027-12-31T23:59:59.000Z>
+
+# Optional: öffentlicher Schlüssel für verschlüsselte Meldungen
+# Encryption: https://<ihre-domain.example>/.well-known/pgp-key.txt
+
+# Optional: Ihre Richtlinie zur koordinierten Offenlegung (siehe CVD-Policy.md)
+Policy: https://<ihre-domain.example>/sicherheit/cvd-policy
+
+# Optional: Danksagungen an Meldende
+# Acknowledgments: https://<ihre-domain.example>/sicherheit/danke
+
+Preferred-Languages: de, en
+
+# Optional, aber empfohlen bei signierter Datei: wo diese Datei verbindlich liegt
+Canonical: https://<ihre-domain.example>/.well-known/security.txt
+
+# Optional: maschinenlesbare Sicherheitshinweise (CSAF-Provider-Metadaten)
+# CSAF: https://<ihre-domain.example>/.well-known/csaf/provider-metadata.json
