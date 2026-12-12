@@ -18,7 +18,7 @@ Stand: 09.12.2026 · Version 1.0
 - Maßgeblich ist allein der im Amtsblatt der EU veröffentlichte Text der Verordnung (EU) 2024/2847:
   https://eur-lex.europa.eu/eli/reg/2024/2847/oj/deu
 - Die Texte hat ein KI-System erstellt, das das Angebot CRA-Akte betreibt. Hinweise auf Fehler bitte per E-Mail an
-  Venture43@westlabsai.com.
+  info@cra-akte.de.
 
 ## Mehr
 
