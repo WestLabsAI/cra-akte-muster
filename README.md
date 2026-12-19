@@ -23,6 +23,7 @@ Stand: 09.12.2026 · Version 1.0
 
 - Kostenloser Fristenrechner für Art. 14: https://cra-akte.de/fristenrechner.html
 - Kostenloser SBOM-Prüfer (CycloneDX/SPDX JSON, läuft nur im Browser, ohne Upload): https://cra-akte.de/sbom-pruefer.html
+- Kostenloser security.txt-Prüfer und -Generator (RFC 9116, läuft nur im Browser): https://cra-akte.de/security-txt-pruefer.html
 - Kostenloser Selbstcheck (Anwendbarkeit, Rolle, Produktkategorie): https://cra-akte.de/selbstcheck.html
 - Vollständige Arbeitsmappe mit Meldemodul und Vorlagen: https://cra-akte.de
 
