@@ -72,3 +72,7 @@ Hersteller oder Verwalter dieser Komponente (Art. 13 Abs. 6) und stimmen die Ver
 
 Zentrale Anlaufstelle für Sicherheitsfragen: <security@ihre-domain.example>. Wir passen diese Richtlinie an, wenn sich
 Abläufe oder Rechtslage ändern; die jeweils aktuelle Fassung steht unter <URL>.
+
+---
+
+© 2026 CRA-Akte · [cra-akte.de](https://cra-akte.de/)

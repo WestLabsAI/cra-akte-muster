@@ -33,3 +33,7 @@ Stand: 09.12.2026 · Version 1.0
 mit Namensnennung: „CRA-Akte (cra-akte.de), CC BY 4.0“. Die zitierten Rechtstexte der EU sind amtliche Werke.
 
 Anbieter: WS West Solar UG (haftungsbeschränkt), Marke WestLabs AI – Impressum: https://cra-akte.de/impressum.html
+
+---
+
+© 2026 CRA-Akte · [cra-akte.de](https://cra-akte.de/)

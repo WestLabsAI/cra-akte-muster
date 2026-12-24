@@ -22,7 +22,7 @@ Contact: mailto:<security@ihre-domain.example>
 Expires: <2027-12-31T23:59:59.000Z>
 
 # Optional: öffentlicher Schlüssel für verschlüsselte Meldungen
-# Encryption: https://<ihre-domain.example>/.well-known/pgp-key.txt
+# Encryption: https://<ihre-domain.example>/pgp-key.txt
 
 # Optional: Ihre Richtlinie zur koordinierten Offenlegung (siehe CVD-Policy.md)
 Policy: https://<ihre-domain.example>/sicherheit/cvd-policy
@@ -37,3 +37,5 @@ Canonical: https://<ihre-domain.example>/.well-known/security.txt
 
 # Optional: maschinenlesbare Sicherheitshinweise (CSAF-Provider-Metadaten)
 # CSAF: https://<ihre-domain.example>/.well-known/csaf/provider-metadata.json
+
+# © 2026 CRA-Akte · https://cra-akte.de/

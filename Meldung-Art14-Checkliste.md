@@ -52,3 +52,7 @@ Zeitpunkt mit Uhrzeit und Zeitzone. Kostenloser Rechner mit Kalenderexport: http
   abschließend geklärt – daher konservativ rechnen.
 - Durchführungsrechtsakte zu Einzelheiten der Meldungen (Art. 14 Abs. 10) und weitere Leitlinien der Kommission
   können Details ändern.
+
+---
+
+© 2026 CRA-Akte · [cra-akte.de](https://cra-akte.de/)
