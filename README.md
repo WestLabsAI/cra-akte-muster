@@ -15,6 +15,7 @@ Stand: 09.12.2026 · Version 1.0
 
 - **Arbeitshilfe, keine Rechtsberatung.** Die Muster ersetzen keine Prüfung Ihres Einzelfalls; die Verantwortung
   für die Einhaltung der Verordnung bleibt beim Hersteller. Fristen bitte eigenständig prüfen.
+- **Nicht durch eine Fachperson geprüft**, etwa aus Recht oder Produktsicherheit.
 - Maßgeblich ist allein der im Amtsblatt der EU veröffentlichte Text der Verordnung (EU) 2024/2847:
   https://eur-lex.europa.eu/eli/reg/2024/2847/oj/deu
 - Hinweise auf Fehler bitte per E-Mail an info@cra-akte.de.
@@ -32,7 +33,7 @@ Stand: 09.12.2026 · Version 1.0
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) – frei nutzbar und anpassbar, auch kommerziell,
 mit Namensnennung: „CRA-Akte (cra-akte.de), CC BY 4.0“. Die zitierten Rechtstexte der EU sind amtliche Werke.
 
-Anbieter: WS West Solar UG (haftungsbeschränkt), Marke WestLabs AI – Impressum: https://cra-akte.de/impressum.html
+Impressum: https://cra-akte.de/impressum.html
 
 ---
 
